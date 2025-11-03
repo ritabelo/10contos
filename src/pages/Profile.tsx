@@ -30,9 +30,10 @@ export const Profile: React.FC = () => {
 
   return (
     <div className="min-h-screen pb-20">
-      <Header title="Profile" />
+      <Header showLogo={false} />
       
       <div className="container-mobile py-6">
+        <h1 className="text-2xl font-bold mb-6">Profile</h1>
         {sections.map((section, idx) => (
           <div key={idx} className="mb-8">
             <h2 className="text-sm font-semibold text-gray-500 dark:text-gray-400 mb-3 px-2">
